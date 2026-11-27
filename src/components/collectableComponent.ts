@@ -30,7 +30,7 @@ export class CollectableComponent extends Component<ArcadeObject>
         this.go.GetComponent(ParticleComponent)!.Fire();
 
         this.go.collide = false;
-        await TweenTo(this.go, 1, { alpha: 0, scale: 1.4, innerY: "-=" + 200 }).promise;
+        await TweenTo(this.go, 1, { alpha: 0, scale: 1.4, innerY: "-=" + 200 });
 
         this.go.Remove();
     }
